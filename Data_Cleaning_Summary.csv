@@ -1,0 +1,8 @@
+Quality Metric,Before Cleaning,After Cleaning
+Total Records,510,500
+Total Columns,12,12
+Missing Values,30,0
+Duplicate Records,10,0
+Invalid Ages,1,0
+Invalid Salaries,1,0
+Invalid Attendance,1,0
